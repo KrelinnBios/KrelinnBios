@@ -18,6 +18,6 @@
 
 <p align="left">
   <a href="https://github.com/KrelinnBios/GitHubProfileContributionFocus">
-    <img src="./contribution-focus-6b790cdc998d.svg" alt="Contribution focus for GitHub's Last year range" />
+    <img src="./contribution-focus-047ede259ec8.svg" alt="Contribution focus for GitHub's Last year range" />
   </a>
 </p>
