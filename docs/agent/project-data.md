@@ -37,7 +37,7 @@ repos-private.json ─┘
 | --- | --- |
 | PrismSelf | <https://prismself.vip/> |
 | AceSurvey | <https://survey.prismself.vip> |
-| Toolbox | <https://toolbox.krelinnbios.com/> |
+| Toolbox | <https://usetoolbox.link/> |
 
 - `fallbackRepos` 保存 `repos.json` 加载失败时的兜底数据。
 - `renderProjects` 中针对项目名称的链接覆盖优先于 `repos.json` 中的 `html_url`。
