@@ -46,7 +46,7 @@ const fallbackRepos = [
   },
   {
     name: "Toolbox",
-    html_url: "https://toolbox.krelinnbios.com/",
+    html_url: "https://usetoolbox.link/",
     description: "按用途整理的资源导航与在线工具。",
     language: "JavaScript",
     stargazers_count: 0,
@@ -249,7 +249,7 @@ function renderProjectRows() {
           : repo.name === "AceSurvey"
             ? "https://survey.prismself.vip"
             : repo.name === "Toolbox"
-              ? "https://toolbox.krelinnbios.com/"
+              ? "https://usetoolbox.link/"
               : repo.html_url;
 
       return `
