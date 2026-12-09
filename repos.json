@@ -58,7 +58,7 @@
     "description": "围绕性别理论、心理概念与人际关系的中文知识库。",
     "fork": false,
     "html_url": "https://github.com/KrelinnBios/PrismSelf",
-    "language": "HTML",
+    "language": "MDX",
     "name": "PrismSelf",
     "stargazers_count": 1
   },
@@ -67,7 +67,7 @@
     "description": "按用途整理的资源导航与在线工具。",
     "fork": false,
     "html_url": "https://github.com/KrelinnBios/Toolbox",
-    "language": "JavaScript",
+    "language": "TypeScript",
     "name": "Toolbox",
     "stargazers_count": 0
   },
