@@ -39,6 +39,7 @@
     "TypeScript": "#3178C6",
     "Python": "#22C55E",
     "PowerShell": "#EC4899",
+    "MDX": "#FCB32C",
     "Other": "#8B949E"
   }
 }

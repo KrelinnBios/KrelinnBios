@@ -12,7 +12,7 @@ const fallbackRepos = [
     name: "PrismSelf",
     html_url: "https://prismself.vip/",
     description: "围绕性别理论、心理概念与人际关系的中文知识库。",
-    language: "HTML",
+    language: "MDX",
     stargazers_count: 0,
     archived: false,
     fork: false,
@@ -87,6 +87,7 @@ const languageColors = {
   TypeScript: "#4f86e8",
   JavaScript: "#f1e05a",
   Python: "#3572a5",
+  MDX: "#fcb32c",
 };
 
 const projectList = document.querySelector("#project-list");
