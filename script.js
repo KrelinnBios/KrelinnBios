@@ -59,7 +59,7 @@ const fallbackRepos = [
     description: "将 Bangumi 收藏迁移到 NeoDB 的本地网页工具。",
     language: "Python",
     stargazers_count: 1,
-    archived: false,
+    archived: true,
     fork: false,
   },
   {
@@ -240,7 +240,11 @@ function renderProjectRows() {
       const language = repo.language || "Profile";
       const color = languageColors[repo.language] || "#8b949e";
       const stars = Number(repo.stargazers_count) || 0;
-      const archiveLabel = repo.archived ? '<span class="archived">ARCHIVED</span>' : "";
+      const archiveLabel = repo.name === "Bgm2NeoDB"
+        ? '<span class="archived">已停止维护</span>'
+        : repo.archived
+          ? '<span class="archived">ARCHIVED</span>'
+          : "";
       const description = repo.name === "PrismSelf"
         ? "围绕性别理论、心理概念与人际关系的中文知识库。"
         : cleanDescription(repo.description);
