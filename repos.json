@@ -9,7 +9,7 @@
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "将 Bangumi 收藏迁移到 NeoDB 的本地网页工具。",
     "fork": false,
     "html_url": "https://github.com/KrelinnBios/Bgm2NeoDB",
