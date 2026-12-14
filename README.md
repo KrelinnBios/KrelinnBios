@@ -15,6 +15,8 @@
   </a>
 </p>
 
+按 GitHub 的语言字节数统计公开仓库的语言占比，包含已归档仓库。
+
 ## 📊 Contribution Focus
 
 <p align="left">
@@ -22,3 +24,5 @@
     <img src="./contribution-focus-bff0b97718ec.svg" alt="Contribution focus for GitHub's Last year range" />
   </a>
 </p>
+
+展示 GitHub「Last year」范围内贡献最多的 5 个仓库。`Other` 包含其余仓库和无法归属到具体仓库的贡献。
