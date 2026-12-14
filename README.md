@@ -17,6 +17,8 @@
 
 按 GitHub 的语言字节数统计公开仓库的语言占比，包含已归档仓库。
 
+生成工具：[Language Donut](https://github.com/KrelinnBios/GitHubProfileLanguageDonut)（已归档）。
+
 ## 📊 Contribution Focus
 
 <p align="left">
@@ -26,3 +28,5 @@
 </p>
 
 展示 GitHub「Last year」范围内贡献最多的 5 个仓库。`Other` 包含其余仓库和无法归属到具体仓库的贡献。
+
+生成工具：[Contribution Focus](https://github.com/KrelinnBios/GitHubProfileContributionFocus)（已归档）。两张图仍由个人主页自动更新。

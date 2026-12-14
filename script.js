@@ -41,7 +41,7 @@ const fallbackRepos = [
     description: "面向无性恋社群的问卷与卡片生成工具。",
     language: "HTML",
     stargazers_count: 0,
-    archived: false,
+    archived: true,
     fork: false,
   },
   {
@@ -74,6 +74,7 @@ const fallbackRepos = [
 ];
 
 const projectOrder = fallbackRepos.map((repo) => repo.name);
+const knownArchivedProjects = new Set(fallbackRepos.filter((repo) => repo.archived).map((repo) => repo.name));
 
 const excludedProjects = new Set([
   "KrelinnBios",
@@ -240,7 +241,7 @@ function renderProjectRows() {
       const language = repo.language || "Profile";
       const color = languageColors[repo.language] || "#8b949e";
       const stars = Number(repo.stargazers_count) || 0;
-      const archiveLabel = repo.archived || repo.name === "Bgm2NeoDB"
+      const archiveLabel = repo.archived || knownArchivedProjects.has(repo.name)
         ? '<span class="archived">ARCHIVED</span>'
         : "";
       const description = repo.name === "PrismSelf"
