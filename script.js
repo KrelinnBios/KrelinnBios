@@ -290,20 +290,15 @@ function renderProjects(repos) {
 }
 
 if (projectFilters) {
-  const panel = projectFilters.closest(".projects");
+  const mobileFilter = window.matchMedia("(max-width: 720px)");
   let stickyFrame = null;
   const updateStickyFilter = () => {
     if (stickyFrame !== null) return;
     stickyFrame = requestAnimationFrame(() => {
       stickyFrame = null;
-      const hasOwnScrollport = panel && getComputedStyle(panel).overflowY === "auto";
-      const inset = Number.parseFloat(getComputedStyle(projectFilters).top) || 0;
-      const top = inset + (hasOwnScrollport
-        ? panel.getBoundingClientRect().top + panel.clientTop + Number.parseFloat(getComputedStyle(panel).paddingTop)
-        : 0);
       projectFilters.toggleAttribute(
         "data-stuck",
-        Math.abs(projectFilters.getBoundingClientRect().top - top) < 0.5,
+        mobileFilter.matches && Math.abs(projectFilters.getBoundingClientRect().top) < 0.5,
       );
     });
   };
@@ -311,7 +306,6 @@ if (projectFilters) {
   document.addEventListener("scroll", updateStickyFilter, { capture: true, passive: true });
   window.addEventListener("resize", updateStickyFilter, { passive: true });
   const filterResizeObserver = new ResizeObserver(updateStickyFilter);
-  if (panel) filterResizeObserver.observe(panel);
   if (projectList) filterResizeObserver.observe(projectList);
   updateStickyFilter();
 
