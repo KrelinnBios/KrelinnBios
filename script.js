@@ -36,21 +36,21 @@ const fallbackRepos = [
     fork: false,
   },
   {
-    name: "AceSurvey",
-    html_url: "https://survey.prismself.vip",
-    description: "面向无性恋社群的问卷与卡片生成工具。",
-    language: "HTML",
-    stargazers_count: 0,
-    archived: true,
-    fork: false,
-  },
-  {
     name: "Toolbox",
     html_url: "https://usetoolbox.link/",
     description: "按用途整理的资源导航与在线工具。",
     language: "JavaScript",
     stargazers_count: 0,
     archived: false,
+    fork: false,
+  },
+  {
+    name: "AceSurvey",
+    html_url: "https://survey.prismself.vip",
+    description: "面向无性恋社群的问卷与卡片生成工具。",
+    language: "HTML",
+    stargazers_count: 0,
+    archived: true,
     fork: false,
   },
   {
@@ -180,7 +180,7 @@ function orderProjects(repos) {
 const projectCategories = [
   { key: "site", label: "独立站点", names: ["Which Me", "PrismSelf"] },
   { key: "app", label: "Android 应用", names: ["NeoDBLite", "YamiboPlus", "YamiboReaderLite"] },
-  { key: "tool", label: "网页工具", names: ["AceSurvey", "Toolbox", "Bgm2NeoDB"] },
+  { key: "tool", label: "网页工具", names: ["Toolbox", "AceSurvey", "Bgm2NeoDB"] },
 ];
 
 const projectCategoryKeys = new Map(
