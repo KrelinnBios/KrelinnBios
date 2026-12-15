@@ -1,6 +1,6 @@
 [
   {
-    "archived": false,
+    "archived": true,
     "description": "面向无性恋社群的问卷与卡片生成工具。",
     "fork": false,
     "html_url": "https://github.com/KrelinnBios/AceSurvey",
@@ -18,7 +18,7 @@
     "stargazers_count": 1
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "基于「Last year」统计范围生成简洁的贡献重心图。",
     "fork": false,
     "html_url": "https://github.com/KrelinnBios/GitHubProfileContributionFocus",
@@ -27,7 +27,7 @@
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "为个人主页生成简洁、可配置的语言占比环形图。",
     "fork": false,
     "html_url": "https://github.com/KrelinnBios/GitHubProfileLanguageDonut",
