@@ -530,13 +530,24 @@ main {
 }
 
 .project-filters {
+  position: sticky;
+  top: 0;
+  z-index: 2;
   display: flex;
   flex: none;
   flex-wrap: wrap;
   gap: 10px;
-  width: fit-content;
-  max-width: 100%;
-  margin: 0 0 20px;
+  width: 100%;
+  margin: -8px 0 12px;
+  padding-block: 8px;
+  background-color: transparent;
+  box-shadow: none;
+  transition: background-color 120ms steps(2, end), box-shadow 120ms steps(2, end);
+}
+
+.project-filters[data-stuck] {
+  background-color: var(--night);
+  box-shadow: 0 1px 0 rgba(151, 145, 196, 0.32);
 }
 
 .filter-chip {
@@ -1079,6 +1090,7 @@ main {
 
   .projects {
     padding: 60px 48px 60px;
+    overflow: visible;
   }
 
   .elsewhere {
@@ -1156,7 +1168,7 @@ main {
 
   .project-filters {
     gap: 8px;
-    margin-bottom: 16px;
+    margin-bottom: 8px;
   }
 
   .filter-chip {
