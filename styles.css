@@ -1159,13 +1159,23 @@ main {
     position: sticky;
     top: 0;
     z-index: 2;
+    box-sizing: border-box;
+    flex-wrap: nowrap;
     gap: 8px;
-    width: 100%;
-    margin: -8px 0 8px;
-    padding-block: 8px;
+    width: calc(100% + var(--projects-gutter) + var(--projects-gutter));
+    max-width: none;
+    margin: -8px calc(-1 * var(--projects-gutter)) 8px;
+    padding: 8px var(--projects-gutter);
+    overflow-x: auto;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
     background-color: transparent;
     box-shadow: none;
     transition: background-color 120ms steps(2, end), box-shadow 120ms steps(2, end);
+  }
+
+  .project-filters::-webkit-scrollbar {
+    display: none;
   }
 
   .project-filters[data-stuck] {
@@ -1378,7 +1388,8 @@ main {
   }
 
   .projects {
-    padding: 34px 18px 34px;
+    --projects-gutter: 18px;
+    padding: 34px var(--projects-gutter);
   }
 
   .projects .section-heading {
@@ -1592,8 +1603,7 @@ main {
   }
 
   .projects {
-    padding-right: 14px;
-    padding-left: 14px;
+    --projects-gutter: 14px;
   }
 
   .filter-chip {
