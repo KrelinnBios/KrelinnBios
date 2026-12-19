@@ -11,7 +11,7 @@
 
 <p align="left">
   <a href="https://github.com/KrelinnBios/GitHubProfileLanguageDonut">
-    <img src="./language-donut-c63f3b7d3748.svg" alt="Language distribution donut chart" />
+    <img src="./language-donut-6c23f45a85fa.svg" alt="Language distribution donut chart" />
   </a>
 </p>
 
