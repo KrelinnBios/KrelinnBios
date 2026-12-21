@@ -39,7 +39,7 @@ const fallbackRepos = [
     name: "Toolbox",
     html_url: "https://usetoolbox.link/",
     description: "按用途整理的资源导航与在线工具。",
-    language: "JavaScript",
+    language: "TypeScript",
     stargazers_count: 0,
     archived: false,
     fork: false,
