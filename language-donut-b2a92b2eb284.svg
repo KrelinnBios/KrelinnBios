@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
  <svg xmlns="http://www.w3.org/2000/svg" width="615" height="188" viewBox="0 0 615 188" role="img" aria-labelledby="title desc">
    <title id="title">Language distribution donut chart</title>
-   <desc id="desc">Language mix across current public repositories: Kotlin 73.2%, MDX 9.2%, TypeScript 7.5%, Python 3.9%, CSS 3.8%, Astro 0.8%, HTML 0.8%, JavaScript 0.7%, PowerShell 0.1%, Other 0.0%.</desc>
+   <desc id="desc">Language mix across current public repositories: Kotlin 73.4%, MDX 9.1%, TypeScript 7.4%, Python 3.9%, CSS 3.8%, Astro 0.8%, HTML 0.8%, JavaScript 0.7%, PowerShell 0.1%, Other 0.0%.</desc>
    <style>
      .label { fill: #24292f; font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
      .percent { fill: #57606a; font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
@@ -21,29 +21,29 @@
    <g>
      <circle cx="26.0" cy="30.5" r="5" fill="#7F52FF"/>
     <text class="label" x="44.0" y="34.5">Kotlin</text>
-    <text class="percent" x="183.0" y="34.5" text-anchor="end">73.2%</text>
+    <text class="percent" x="183.0" y="34.5" text-anchor="end">73.4%</text>
     <rect class="bar-track" x="44.0" y="43.5" width="139.0" height="3" rx="1.5"/>
-    <rect x="44.0" y="43.5" width="101.73" height="3" rx="1.5" fill="#7F52FF"/>
+    <rect x="44.0" y="43.5" width="102.03" height="3" rx="1.5" fill="#7F52FF"/>
     <circle cx="26.0" cy="62.5" r="5" fill="#FCB32C"/>
     <text class="label" x="44.0" y="66.5">MDX</text>
-    <text class="percent" x="183.0" y="66.5" text-anchor="end">9.2%</text>
+    <text class="percent" x="183.0" y="66.5" text-anchor="end">9.1%</text>
     <rect class="bar-track" x="44.0" y="75.5" width="139.0" height="3" rx="1.5"/>
-    <rect x="44.0" y="75.5" width="12.78" height="3" rx="1.5" fill="#FCB32C"/>
+    <rect x="44.0" y="75.5" width="12.68" height="3" rx="1.5" fill="#FCB32C"/>
     <circle cx="26.0" cy="94.5" r="5" fill="#3178C6"/>
     <text class="label" x="44.0" y="98.5">TypeScript</text>
-    <text class="percent" x="183.0" y="98.5" text-anchor="end">7.5%</text>
+    <text class="percent" x="183.0" y="98.5" text-anchor="end">7.4%</text>
     <rect class="bar-track" x="44.0" y="107.5" width="139.0" height="3" rx="1.5"/>
-    <rect x="44.0" y="107.5" width="10.39" height="3" rx="1.5" fill="#3178C6"/>
+    <rect x="44.0" y="107.5" width="10.31" height="3" rx="1.5" fill="#3178C6"/>
     <circle cx="26.0" cy="126.5" r="5" fill="#22C55E"/>
     <text class="label" x="44.0" y="130.5">Python</text>
     <text class="percent" x="183.0" y="130.5" text-anchor="end">3.9%</text>
     <rect class="bar-track" x="44.0" y="139.5" width="139.0" height="3" rx="1.5"/>
-    <rect x="44.0" y="139.5" width="5.40" height="3" rx="1.5" fill="#22C55E"/>
+    <rect x="44.0" y="139.5" width="5.36" height="3" rx="1.5" fill="#22C55E"/>
     <circle cx="26.0" cy="158.5" r="5" fill="#00B8D9"/>
     <text class="label" x="44.0" y="162.5">CSS</text>
     <text class="percent" x="183.0" y="162.5" text-anchor="end">3.8%</text>
     <rect class="bar-track" x="44.0" y="171.5" width="139.0" height="3" rx="1.5"/>
-    <rect x="44.0" y="171.5" width="5.26" height="3" rx="1.5" fill="#00B8D9"/>
+    <rect x="44.0" y="171.5" width="5.22" height="3" rx="1.5" fill="#00B8D9"/>
     <circle cx="209.0" cy="30.5" r="5" fill="#9E3ADF"/>
     <text class="label" x="227.0" y="34.5">Astro</text>
     <text class="percent" x="366.0" y="34.5" text-anchor="end">0.8%</text>
@@ -73,17 +73,17 @@
 
    <g>
      <path class="donut-track" d="M 508.00 11.00 A 83.00 83.00 0 1 1 508.00 177.00 A 83.00 83.00 0 1 1 508.00 11.00 L 508.00 33.00 A 61.00 61.00 0 1 0 508.00 155.00 A 61.00 61.00 0 1 0 508.00 33.00 Z" />
-     <path class="segment" d="M 508.00 11.00 A 83.00 83.00 0 1 1 426.00 106.87 Q 435.68 97.56 447.74 103.46 A 61.00 61.00 0 1 0 508.00 33.00 Q 515.70 22.00 508.00 11.00 Z" fill="#7F52FF" />
-    <path class="segment" d="M 426.00 106.87 A 83.00 83.00 0 0 1 432.11 60.39 Q 445.29 57.80 452.23 69.30 A 61.00 61.00 0 0 0 447.74 103.46 Q 435.68 97.56 426.00 106.87 Z" fill="#FCB32C" />
-    <path class="segment" d="M 432.11 60.39 A 83.00 83.00 0 0 1 455.27 29.90 Q 468.20 33.51 469.25 46.89 A 61.00 61.00 0 0 0 452.23 69.30 Q 445.29 57.80 432.11 60.39 Z" fill="#3178C6" />
-    <path class="segment" d="M 455.27 29.90 A 83.00 83.00 0 0 1 472.15 19.14 Q 483.85 25.74 481.65 38.98 A 61.00 61.00 0 0 0 469.25 46.89 Q 468.20 33.51 455.27 29.90 Z" fill="#22C55E" />
-    <path class="segment" d="M 472.15 19.14 A 83.00 83.00 0 0 1 490.62 12.84 Q 500.45 21.98 495.23 34.35 A 61.00 61.00 0 0 0 481.65 38.98 Q 483.85 25.74 472.15 19.14 Z" fill="#00B8D9" />
-    <path class="segment" d="M 490.62 12.84 A 83.00 83.00 0 0 1 494.87 12.04 Q 504.22 21.69 498.35 33.77 A 61.00 61.00 0 0 0 495.23 34.35 Q 500.45 21.98 490.62 12.84 Z" fill="#9E3ADF" />
-    <path class="segment" d="M 494.87 12.04 A 83.00 83.00 0 0 1 498.99 11.49 Q 507.84 21.59 501.38 33.36 A 61.00 61.00 0 0 0 498.35 33.77 Q 504.22 21.69 494.87 12.04 Z" fill="#E34F26" />
-    <path class="segment" d="M 498.99 11.49 A 83.00 83.00 0 0 1 502.79 11.16 Q 511.16 21.66 504.17 33.12 A 61.00 61.00 0 0 0 501.38 33.36 Q 507.84 21.59 498.99 11.49 Z" fill="#F7DF1E" />
+     <path class="segment" d="M 508.00 11.00 A 83.00 83.00 0 1 1 425.84 105.78 Q 435.64 96.60 447.62 102.66 A 61.00 61.00 0 1 0 508.00 33.00 Q 515.70 22.00 508.00 11.00 Z" fill="#7F52FF" />
+    <path class="segment" d="M 425.84 105.78 A 83.00 83.00 0 0 1 432.41 59.73 Q 445.60 57.26 452.44 68.81 A 61.00 61.00 0 0 0 447.62 102.66 Q 435.64 96.60 425.84 105.78 Z" fill="#FCB32C" />
+    <path class="segment" d="M 432.41 59.73 A 83.00 83.00 0 0 1 455.59 29.64 Q 468.51 33.31 469.48 46.70 A 61.00 61.00 0 0 0 452.44 68.81 Q 445.60 57.26 432.41 59.73 Z" fill="#3178C6" />
+    <path class="segment" d="M 455.59 29.64 A 83.00 83.00 0 0 1 472.38 19.03 Q 484.06 25.66 481.82 38.90 A 61.00 61.00 0 0 0 469.48 46.70 Q 468.51 33.31 455.59 29.64 Z" fill="#22C55E" />
+    <path class="segment" d="M 472.38 19.03 A 83.00 83.00 0 0 1 490.72 12.82 Q 500.54 21.98 495.30 34.34 A 61.00 61.00 0 0 0 481.82 38.90 Q 484.06 25.66 472.38 19.03 Z" fill="#00B8D9" />
+    <path class="segment" d="M 490.72 12.82 A 83.00 83.00 0 0 1 494.94 12.03 Q 504.27 21.69 498.40 33.76 A 61.00 61.00 0 0 0 495.30 34.34 Q 500.54 21.98 490.72 12.82 Z" fill="#9E3ADF" />
+    <path class="segment" d="M 494.94 12.03 A 83.00 83.00 0 0 1 499.02 11.49 Q 507.86 21.59 501.40 33.36 A 61.00 61.00 0 0 0 498.40 33.76 Q 504.27 21.69 494.94 12.03 Z" fill="#E34F26" />
+    <path class="segment" d="M 499.02 11.49 A 83.00 83.00 0 0 1 502.79 11.16 Q 511.16 21.66 504.17 33.12 A 61.00 61.00 0 0 0 501.40 33.36 Q 507.86 21.59 499.02 11.49 Z" fill="#F7DF1E" />
     <path class="segment" d="M 502.79 11.16 A 83.00 83.00 0 0 1 505.39 11.04 Q 513.43 21.79 506.08 33.03 A 61.00 61.00 0 0 0 504.17 33.12 Q 511.16 21.66 502.79 11.16 Z" fill="#EC4899" />
     <path class="segment" d="M 505.39 11.04 A 83.00 83.00 0 0 1 508.00 11.00 Q 515.70 22.00 508.00 33.00 A 61.00 61.00 0 0 0 506.08 33.03 Q 513.43 21.79 505.39 11.04 Z" fill="#8B949E" />
    </g>
-   <text class="center-value" x="508.0" y="92.0">73.2%</text>
+   <text class="center-value" x="508.0" y="92.0">73.4%</text>
   <text class="center-label" x="508.0" y="113.0">Kotlin</text>
 </svg>
